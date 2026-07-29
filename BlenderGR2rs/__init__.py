@@ -10,7 +10,7 @@ bl_info = {
     "location": "File > Import/Export > Granny GR2",
     "description": "Import and export Granny 3D (.gr2) files using granny_rs",
     "warning": "",
-    "doc_url": "https://github.com/granny_rs/granny_rs",
+    "doc_url": "https://github.com/mq1n/BlenderGR2rs",
     "category": "Import-Export",
 }
 

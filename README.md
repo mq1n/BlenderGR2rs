@@ -61,12 +61,6 @@ BlenderGR2rs/
 
 There is no add-on preferences panel and no environment variable for the primary library path — placement is the only mechanism.
 
-### Building the native library
-
-The `granny_rs` Rust crate is **not in this repository** (no `Cargo.toml`, no `*.rs`, no `target/`). Obtain it separately (`bl_info.doc_url` → `github.com/granny_rs/granny_rs`), build it, and copy the artifact into `lib/<platform>/`.
-
-`initialize()` performs **no ABI or version check**. A mismatched native library can abort the Blender process, since only the legacy texture path is subprocess-isolated.
-
 ### Environment variables
 
 | Variable | Module | Effect |
